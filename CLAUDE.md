@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-이 파일은 이 레포지토리에서 Claude Code (claude.ai/code)가 작업할 때 필요한 지침을 제공합니다.
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## 개발 명령어
 
