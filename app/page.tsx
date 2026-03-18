@@ -1,3 +1,4 @@
+import Link from "next/link"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
@@ -7,7 +8,7 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="container max-w-screen-2xl px-4 py-24 mx-auto">
+      <section className="mx-auto max-w-screen-2xl px-4 py-24">
         <div className="flex flex-col items-center text-center space-y-8">
           <div className="space-y-4">
             <Badge variant="secondary" className="text-sm">
@@ -25,20 +26,25 @@ export default function Home() {
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="text-lg px-8">
-              <Rocket className="mr-2 h-5 w-5" />
-              시작하기
+            <Button asChild size="lg" className="text-lg px-8">
+              <Link href="/docs">
+                <Rocket className="mr-2 h-5 w-5" />
+                시작하기
+              </Link>
             </Button>
-            <Button variant="outline" size="lg" className="text-lg px-8">
-              <Code className="mr-2 h-5 w-5" />
-              GitHub 보기
+            {/* TODO: GitHub URL로 교체하세요 */}
+            <Button asChild variant="outline" size="lg" className="text-lg px-8">
+              <Link href="" target="_blank" rel="noreferrer">
+                <Code className="mr-2 h-5 w-5" />
+                GitHub 보기
+              </Link>
             </Button>
           </div>
         </div>
       </section>
 
       {/* Features Section */}
-      <section className="container max-w-screen-2xl px-4 py-24 mx-auto">
+      <section className="mx-auto max-w-screen-2xl px-4 py-24">
         <div className="text-center space-y-4 mb-16">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
             모든 것이 준비되어 있습니다
@@ -125,16 +131,18 @@ export default function Home() {
 
       {/* CTA Section */}
       <section className="bg-muted/30 py-24">
-        <div className="container max-w-screen-2xl px-4 mx-auto text-center space-y-8">
+        <div className="mx-auto max-w-screen-2xl px-4 text-center space-y-8">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
             지금 바로 시작해보세요
           </h2>
           <p className="max-w-xl mx-auto text-lg text-muted-foreground">
             몇 분 만에 현대적인 웹 애플리케이션 개발을 시작할 수 있습니다.
           </p>
-          <Button size="lg" className="text-lg px-8">
-            <Rocket className="mr-2 h-5 w-5" />
-            시작하기
+          <Button asChild size="lg" className="text-lg px-8">
+            <Link href="/docs">
+              <Rocket className="mr-2 h-5 w-5" />
+              시작하기
+            </Link>
           </Button>
         </div>
       </section>

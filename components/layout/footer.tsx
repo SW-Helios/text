@@ -13,8 +13,9 @@ export function Footer() {
               Next.js Starter Kit
             </Link>
             로 구축되었습니다. 소스 코드는{" "}
+            {/* TODO: GitHub 저장소 URL로 교체하세요 */}
             <Link
-              href="#"
+              href=""
               target="_blank"
               rel="noreferrer"
               className="font-medium underline underline-offset-4"
@@ -26,7 +27,7 @@ export function Footer() {
         </div>
         <div className="flex items-center space-x-1">
           <p className="text-sm text-muted-foreground">
-            © 2025 All rights reserved.
+            © {new Date().getFullYear()} All rights reserved.
           </p>
         </div>
       </div>
